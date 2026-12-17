@@ -1,0 +1,56 @@
+# Sitio Hugo de los apuntes de Normativa de ciberseguridad (5026)
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Normativa-Seguridad/"
+locale = "es-es"
+title = "Normativa de ciberseguridad"
+theme = "hugo-book"
+copyright = "Apuntes de Normativa de ciberseguridad (5026) · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "BOE · Códigos electrónicos"
+    url = "https://www.boe.es/biblioteca_juridica/codigos/"
+    weight = 10
+  [[menu.after]]
+    name = "AEPD"
+    url = "https://www.aepd.es/"
+    weight = 20
+  [[menu.after]]
+    name = "CCN · ENS"
+    url = "https://ens.ccn.cni.es/"
+    weight = 30
+  [[menu.after]]
+    name = "INCIBE · Protege tu empresa"
+    url = "https://www.incibe.es/empresas"
+    weight = 40
+  [[menu.after]]
+    name = "EUR-Lex"
+    url = "https://eur-lex.europa.eu/"
+    weight = 50

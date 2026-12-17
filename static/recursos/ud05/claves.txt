@@ -1,0 +1,12 @@
+# Palabras clave para vigilar-boe.py (una por línea; da igual mayúsculas y tildes)
+ciberseguridad
+seguridad de las redes
+esquema nacional de seguridad
+protección de datos
+datos personales
+comercio electrónico
+servicios de la sociedad de la información
+consumidores
+protección del informante
+2022/2555
+2016/679

@@ -1,0 +1,5 @@
+id,obligacion,riesgo,area,prob,impacto,controles,prob_res,impacto_res,tratamiento,responsable
+R01,LSSI art. 21 y RGPD art. 6,Enviar boletines comerciales a clientes que no lo han consentido,Marketing,4,3,Doble opción (double opt-in) y baja en un clic en cada envío,2,3,Reducir,Responsable de marketing
+R02,RGPD arts. 12 y 17,No atender una solicitud de supresión en el plazo de un mes,Atención al cliente,3,3,Procedimiento de derechos con tickets y aviso a los 20 días,1,3,Reducir,Responsable de atención al cliente
+R03,RD 311/2022 (ENS) y pliego municipal,Prestar el servicio al Ayuntamiento sin cumplir las medidas del ENS,Sistemas,4,5,,4,5,Reducir,Responsable de seguridad
+R04,Ley 2/2023,No disponer de canal interno de información pese a tener más de 50 personas,Dirección,1,4,,1,4,Aceptar,Responsable de cumplimiento
