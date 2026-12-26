@@ -13,5 +13,6 @@ Cumplir la ley no es algo que pase solo: hace falta que la dirección lo quiera,
 |---|---|
 | [Teoría](/ud01-cumplimiento/ud01-teoria/) | Bases del cumplimiento, buen gobierno y ética, políticas y estructura, responsable de cumplimiento, relación con terceros (2 h) |
 | [Prácticas](/ud01-cumplimiento/ud01-practicas/) | Mapa de obligaciones de MiTienda, código ético y política de cumplimiento, funciones del responsable y cláusulas para proveedores (3 h) |
+| [Juego](/ud01-cumplimiento/ud01-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 5 horas (2 h de teoría y 3 h de prácticas).

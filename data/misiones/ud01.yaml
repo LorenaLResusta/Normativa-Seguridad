@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué es el cumplimiento normativo?"
+  o: ["Cumplir las leyes y también los compromisos que asume la organización", "Pagar impuestos y nada más", "Tener abogados", "Evitar inspecciones"]
+  e: "Incluye lo obligatorio y lo voluntario que se ha prometido cumplir."
+  ref: "1-las-bases-del-cumplimiento-normativo"
+- q: "Una práctica es legal, pero engaña a los clientes. ¿Qué falla?"
+  o: ["La ética profesional", "Nada, si es legal", "La contabilidad", "El sistema informático"]
+  e: "Que algo sea legal no significa que sea correcto."
+  ref: "2-buen-gobierno-y-ética-profesional"
+- q: "¿Qué diferencia una política de un procedimiento?"
+  o: ["La política dice qué se quiere y el procedimiento, cómo se hace", "Son lo mismo", "El procedimiento lo firma el cliente", "La política es secreta"]
+  e: "Primero la intención, después los pasos."
+  ref: "3-políticas-procedimientos-y-estructura"
+- q: "¿De quién debería depender la función de cumplimiento?"
+  o: ["De la dirección o del órgano de gobierno, con acceso directo", "Del departamento de ventas", "Del becario", "Del proveedor"]
+  e: "Si depende de quien debe controlar, pierde independencia."
+  ref: "4-el-responsable-de-cumplimiento"
+- q: "Contratas a un proveedor que tratará datos de tus clientes. ¿Qué haces antes?"
+  o: ["Comprobar sus garantías y firmar un contrato que las recoja", "Fiarte de su web", "Pedirle un descuento", "Esperar al primer problema"]
+  e: "Puedes delegar la tarea, pero sigues siendo responsable."
+  ref: "5-cumplimiento-y-terceros"
+- q: "¿Qué indica que la dirección se toma en serio el cumplimiento?"
+  o: ["Que cumple las mismas normas y da recursos", "Que cuelga un cartel", "Que firma sin leer", "Que lo delega todo"]
+  e: "Se llama ejemplo desde arriba y la plantilla lo nota enseguida."
+  ref: "2-buen-gobierno-y-ética-profesional"
+- q: "¿Qué es un conflicto de intereses?"
+  o: ["Un interés personal que puede influir en una decisión de trabajo", "Una discusión entre compañeros", "Una huelga", "Un error de cálculo"]
+  e: "Se declara, y esa persona no toma la decisión."
+  ref: "2-buen-gobierno-y-ética-profesional"
+parejas:
+- ["Primera línea", "Quien hace el trabajo y gestiona sus riesgos"]
+- ["Segunda línea", "Cumplimiento y gestión de riesgos"]
+- ["Tercera línea", "Auditoría interna"]
+- ["Código ético", "Valores y conductas esperadas"]
+- ["Diligencia debida", "Investigar a un tercero antes de contratar"]
+- ["Órgano de gobierno", "Responsable último"]
+caza:
+  titulo: "Política de cumplimiento con tres errores"
+  lineas:
+  - ["Política de cumplimiento de MiTienda"]
+  - ["1. Se aplica a toda la plantilla, excepto a la dirección.", "Se aplica a todo el mundo, y la dirección da ejemplo."]
+  - ["2. La persona responsable de cumplimiento informa al consejo."]
+  - ["3. Esa misma persona dirige ventas y cobra según lo vendido.", "Hay conflicto de intereses: controlaría su propio trabajo."]
+  - ["4. Los proveedores con acceso a datos firman un contrato específico."]
+  - ["5. Los regalos de más de 50 euros se declaran."]
+  - ["6. Quien avise de un incumplimiento dará la cara ante la plantilla.", "La identidad de quien informa es confidencial y está protegida."]
+  - ["7. La política se revisa cada año."]

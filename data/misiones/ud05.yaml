@@ -1,0 +1,46 @@
+quiz:
+- q: "¿A quién obliga el Esquema Nacional de Seguridad?"
+  o: ["Al sector público y a sus proveedores en lo que afecte al servicio", "A cualquier tienda", "Solo al ejército", "A los particulares"]
+  e: "Por eso una empresa privada puede necesitarlo para contratar con un ayuntamiento."
+  ref: "2-el-esquema-nacional-de-seguridad"
+- q: "¿Cómo se decide la categoría de un sistema en el ENS?"
+  o: ["Según el impacto de un incidente en cada dimensión de seguridad", "Según su precio", "Según los años que tiene", "Por sorteo"]
+  e: "Manda la dimensión con el nivel más alto."
+  ref: "2-el-esquema-nacional-de-seguridad"
+- q: "¿Qué diferencia NIS2 de NIS?"
+  o: ["Más sectores, más exigencia y responsabilidad de la dirección", "Solo cambia el nombre", "Es menos estricta", "Solo afecta a bancos"]
+  e: "NIS2 distingue entidades esenciales e importantes."
+  ref: "3-nis-y-nis2"
+- q: "¿Cuál es un ejemplo de infraestructura crítica?"
+  o: ["Una central eléctrica", "Una tienda de ropa", "Un blog", "Un gimnasio"]
+  e: "Si falla, afecta a servicios esenciales para la población."
+  ref: "4-infraestructuras-críticas"
+- q: "¿Qué certifica ISO 27001?"
+  o: ["El sistema de gestión de la seguridad de la información", "Que nunca habrá incidentes", "Un producto", "A una persona"]
+  e: "No promete cero incidentes, sino una gestión ordenada."
+  ref: "5-normas-técnicas-iso-27001-e-iso-22301"
+- q: "¿Para qué sirve ISO 22301?"
+  o: ["Para gestionar la continuidad del negocio", "Para cifrar discos", "Para contratar personal", "Para diseñar webs"]
+  e: "Ayuda a seguir funcionando durante una interrupción."
+  ref: "5-normas-técnicas-iso-27001-e-iso-22301"
+- q: "¿Qué es la vigilancia normativa?"
+  o: ["Seguir de forma periódica los cambios de normas que te afectan", "Vigilar al personal", "Instalar cámaras", "Leer el correo"]
+  e: "El BOE permite crear alertas por tema."
+  ref: "6-la-vigilancia-normativa"
+parejas:
+- ["ENS", "Real Decreto 311/2022"]
+- ["NIS2", "Directiva (UE) 2022/2555"]
+- ["ISO 27001", "Seguridad de la información"]
+- ["ISO 22301", "Continuidad del negocio"]
+- ["Declaración de aplicabilidad", "Qué controles se aplican y por qué"]
+- ["Trazabilidad", "Saber quién hizo qué y cuándo"]
+caza:
+  titulo: "Matriz «de la norma al control» con tres errores"
+  lineas:
+  - ["Requisito: controlar los accesos · Control: segundo factor · Evidencia: listado de cuentas"]
+  - ["Requisito: copias de seguridad · Control: copia diaria · Evidencia: «se hacen, seguro»", "Una evidencia se puede enseñar: el informe de la última restauración, por ejemplo."]
+  - ["Requisito: gestión de incidentes · Control: procedimiento y contacto · Evidencia: acta del simulacro"]
+  - ["Requisito: NIS2, alerta temprana en 24 días", "Son 24 horas para la alerta temprana y 72 horas para la notificación."]
+  - ["Requisito: formación · Control: curso anual · Evidencia: resultados del curso"]
+  - ["Requisito: ISO 27001 · Control: aplicar los 93 controles sin analizar riesgos", "Los controles se eligen según los riesgos y se justifica cuáles no se aplican."]
+  - ["Responsable y fecha de revisión en cada fila"]

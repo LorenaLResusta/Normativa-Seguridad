@@ -13,5 +13,6 @@ Un **sistema de gestión de cumplimiento** es la forma ordenada de saber qué no
 |---|---|
 | [Teoría](/ud02-sistema/ud02-teoria/) | Normas según el tipo de organización, ISO 37301 (antes ISO 19600), gestión del riesgo con ISO 31000, documentación del sistema (2 h) |
 | [Prácticas](/ud02-sistema/ud02-practicas/) | Inventario normativo, análisis de diferencias con ISO 37301, matriz de riesgos de cumplimiento y manual del sistema (4 h) |
+| [Juego](/ud02-sistema/ud02-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 6 horas (2 h de teoría y 4 h de prácticas).

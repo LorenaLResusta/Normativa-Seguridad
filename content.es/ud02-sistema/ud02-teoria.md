@@ -120,6 +120,9 @@ flowchart TD
 
 Distintos tipos de organizaciones tienen **riesgos de cumplimiento** distintos. Para MiTienda, por ejemplo: enviar boletines sin consentimiento (LSSI y RGPD), no atender un derecho de supresión en plazo, no cumplir el ENS en el contrato municipal, usar software sin licencia o que un comercial ofrezca regalos al responsable de compras de un club.
 
+> [!WARNING]
+> **Error típico:** poner todos los riesgos en «medio». Si todo es igual de importante, no has priorizado nada. Obliga a que alguno sea el primero.
+
 ## 4. Documentar el sistema
 
 Lo que no está documentado, para una auditoría o un juez, **no existe**. La documentación mínima del sistema es:
@@ -138,7 +141,8 @@ Toda la documentación necesita **control documental**: versión, fecha, autorí
 **Wirecard**, una empresa alemana de pagos electrónicos que llegó a formar parte del índice DAX, se declaró insolvente en junio de 2020 tras reconocer que **1 900 millones de euros** que figuraban en sus cuentas probablemente **no existían**. Durante años, periodistas del *Financial Times* habían publicado indicios de fraude, pero ni los controles internos, ni la auditoría externa, ni el supervisor financiero reaccionaron a tiempo. El caso provocó una reforma de la supervisión financiera alemana y es hoy un ejemplo de manual de lo que pasa cuando el sistema de control **existe en el papel pero nadie verifica las evidencias**.
 {{< /caso >}}
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-sistema/ud02-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 
