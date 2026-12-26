@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué norma está por encima?"
+  o: ["La Constitución", "Una orden ministerial", "Un decreto autonómico", "Un contrato"]
+  e: "Una norma inferior no puede contradecir a una superior."
+  ref: "1-las-fuentes-del-derecho"
+- q: "Pides la fecha de nacimiento para enviar un boletín. ¿Qué principio incumples?"
+  o: ["Minimización de datos", "Exactitud", "Portabilidad", "Integridad"]
+  e: "Solo se piden los datos necesarios para la finalidad."
+  ref: "2-conceptos-principios-y-derechos"
+- q: "Una clienta quiere saber qué datos tienes de ella. ¿Qué derecho ejerce y en qué plazo respondes?"
+  o: ["Acceso, en un mes", "Olvido, en un año", "Portabilidad, en 24 horas", "Oposición, sin plazo"]
+  e: "El plazo se puede ampliar dos meses en casos complejos, avisando."
+  ref: "2-conceptos-principios-y-derechos"
+- q: "¿Qué significa «privacidad por defecto»?"
+  o: ["La opción más protectora viene ya activada", "El usuario tiene que activarla", "No se recogen datos nunca", "Se cifra todo"]
+  e: "Quien no toca nada queda protegido."
+  ref: "3-privacidad-desde-el-diseño-y-por-defecto"
+- q: "Sustituyes los nombres por códigos y guardas la tabla aparte. ¿Qué has hecho?"
+  o: ["Seudonimizar: siguen siendo datos personales", "Anonimizar: ya no son datos personales", "Cifrar", "Borrar"]
+  e: "Con la tabla se puede volver a identificar a la persona."
+  ref: "5-medidas-para-reducir-los-riesgos"
+- q: "¿Qué hace el delegado de protección de datos?"
+  o: ["Informa, asesora y supervisa", "Decide para qué se usan los datos", "Paga las multas", "Programa la web"]
+  e: "Quien decide es el responsable del tratamiento."
+  ref: "6-el-delegado-de-protección-de-datos"
+- q: "¿Cuál es la multa máxima del RGPD por las infracciones más graves?"
+  o: ["20 millones de euros o el 4 % de la facturación mundial, lo que sea mayor", "60.000 euros", "1 millón fijo", "El 50 % del beneficio"]
+  e: "Para otras infracciones el tope es 10 millones o el 2 %."
+  ref: "7-sanciones"
+parejas:
+- ["Responsable", "Decide para qué y cómo se tratan los datos"]
+- ["Encargado", "Trata datos por cuenta de otro"]
+- ["Dato de salud", "Categoría especial"]
+- ["EIPD", "Evalúa el impacto cuando hay alto riesgo"]
+- ["Supresión", "Derecho a que borren tus datos"]
+- ["Portabilidad", "Llevarte tus datos a otro servicio"]
+caza:
+  titulo: "Formulario de registro con tres errores de privacidad"
+  lineas:
+  - ["Crear cuenta en MiTienda"]
+  - ["- Correo electrónico (para gestionar tus pedidos)"]
+  - ["- Contraseña (12 caracteres o más)"]
+  - ["- Religión (obligatorio)", "Es una categoría especial y no hace falta para vender."]
+  - ["- Dirección de envío (se pide al hacer el primer pedido)"]
+  - ["[x] Acepto recibir publicidad de MiTienda y sus socios", "El consentimiento no puede venir marcado y tiene que ser específico para cada finalidad."]
+  - ["Responsable: MiTienda SL · Finalidad: gestionar tu cuenta"]
+  - ["Conservamos tus datos indefinidamente", "Hay que indicar un plazo o el criterio para calcularlo."]
+  - ["Puedes ejercer tus derechos en privacidad@mitienda.example"]

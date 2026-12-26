@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Puede ser condenada una empresa en España?"
+  o: ["Sí, por los delitos que el Código Penal prevé para personas jurídicas", "No, solo las personas", "Solo si es pública", "Solo si es extranjera"]
+  e: "Desde la reforma de 2010 puede responder además de la persona que cometió el delito."
+  ref: "1-cuándo-responde-penalmente-una-empresa"
+- q: "¿Qué puede eximir a la empresa de esa responsabilidad?"
+  o: ["Un modelo de prevención adoptado y aplicado con eficacia antes del delito", "Pedir perdón", "Un modelo comprado después", "Despedir a alguien"]
+  e: "Un modelo de papel que nadie aplica no sirve."
+  ref: "3-medidas-y-sistema-de-gestión-del-cumplimiento-penal"
+- q: "Una web de venta usa programas sin licencia. ¿Qué riesgo penal es?"
+  o: ["Contra la propiedad intelectual", "Contra el medio ambiente", "Ninguno", "Blanqueo de capitales"]
+  e: "El informático suele ser quien mejor puede detectarlo."
+  ref: "2-los-riesgos-penales-de-una-empresa"
+- q: "¿Qué empresas privadas están obligadas a tener canal interno de información?"
+  o: ["Las de 50 o más personas trabajadoras", "Todas, sin excepción", "Las de más de 1.000", "Solo los bancos"]
+  e: "Algunos sectores están obligados con cualquier tamaño."
+  ref: "4-el-canal-interno-de-información"
+- q: "¿Qué prohíbe la Ley 2/2023 contra quien informa?"
+  o: ["Las represalias", "Las entrevistas", "Los agradecimientos", "Las vacaciones"]
+  e: "Despedir o degradar a quien informa de buena fe es una represalia."
+  ref: "4-el-canal-interno-de-información"
+- q: "Recibes por el canal una comunicación anónima. ¿Qué haces?"
+  o: ["Admitirla y tramitarla igual", "Borrarla", "Buscar quién la ha enviado", "Pedir el DNI"]
+  e: "La ley permite informar de forma anónima."
+  ref: "4-el-canal-interno-de-información"
+- q: "¿Qué es un pago de facilitación?"
+  o: ["Un pequeño pago para acelerar un trámite, y también es soborno", "Una comisión bancaria", "Una propina legal siempre", "Un anticipo de nómina"]
+  e: "ISO 37001 lo trata como soborno."
+  ref: "5-antisoborno-e-iso-37001"
+parejas:
+- ["Art. 31 bis", "Responsabilidad penal de la empresa"]
+- ["UNE 19601", "Sistema de cumplimiento penal"]
+- ["ISO 37001", "Sistema antisoborno"]
+- ["Ley 2/2023", "Protección de quien informa"]
+- ["3 meses", "Plazo general para responder a una comunicación"]
+- ["Cohecho", "Corromper a un cargo público"]
+caza:
+  titulo: "Normas del canal de información, con tres errores"
+  lineas:
+  - ["Canal interno de MiTienda"]
+  - ["1. Se puede informar por escrito, de palabra o de forma anónima."]
+  - ["2. El acuse de recibo se envía en siete días naturales."]
+  - ["3. La comunicación llega a todo el departamento para agilizarla.", "La identidad y el contenido son confidenciales. Solo accede quien gestiona el caso."]
+  - ["4. La persona investigada tiene derecho a ser oída."]
+  - ["5. Los datos se guardan para siempre.", "Solo se conservan el tiempo necesario para investigar."]
+  - ["6. Antes de acudir a la autoridad es obligatorio usar este canal.", "Se puede ir directamente al canal externo de la autoridad."]
+  - ["7. Se prohíben las represalias."]

@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Por dónde se empieza un sistema de cumplimiento?"
+  o: ["Por saber qué normas y obligaciones te afectan", "Por comprar un programa", "Por sancionar", "Por imprimir carteles"]
+  e: "No puedes cumplir lo que no sabes que te obliga."
+  ref: "1-las-normas-que-afectan-a-cada-organización"
+- q: "¿Qué es ISO 37301?"
+  o: ["La norma de sistemas de gestión de cumplimiento, certificable", "Una ley española", "Un reglamento europeo", "Un programa"]
+  e: "Es voluntaria. Describe cómo organizar el sistema."
+  ref: "2-recomendaciones-de-iso-37301"
+- q: "En ISO 31000, ¿qué se hace antes de valorar los riesgos?"
+  o: ["Identificarlos y analizarlos", "Contratar un seguro", "Eliminarlos", "Publicarlos"]
+  e: "Identificar, analizar, evaluar y tratar."
+  ref: "3-análisis-y-evaluación-de-riesgos-con-iso-31000"
+- q: "Dejas de recoger un dato que no necesitas. ¿Qué tratamiento del riesgo es?"
+  o: ["Evitarlo", "Aceptarlo", "Compartirlo", "Ignorarlo"]
+  e: "Si no tienes el dato, no te lo pueden robar."
+  ref: "3-análisis-y-evaluación-de-riesgos-con-iso-31000"
+- q: "¿Quién acepta un riesgo residual alto?"
+  o: ["La dirección, por escrito", "Quien lo descubre", "El proveedor", "Nadie"]
+  e: "Aceptar un riesgo es una decisión y tiene que quedar registrada."
+  ref: "3-análisis-y-evaluación-de-riesgos-con-iso-31000"
+- q: "¿Qué demuestra que un control funciona?"
+  o: ["Las evidencias: registros, informes y pruebas", "Que esté escrito", "Que sea caro", "Que nadie se queje"]
+  e: "En una auditoría, lo que no se puede demostrar no cuenta."
+  ref: "4-documentar-el-sistema"
+- q: "¿Qué debe tener cada documento del sistema?"
+  o: ["Versión, fecha, responsable y aprobación", "Muchas páginas", "Un color distinto", "Una traducción al inglés"]
+  e: "Así sabes cuál es el vigente."
+  ref: "4-documentar-el-sistema"
+parejas:
+- ["Reglamento de la UE", "Se aplica directamente"]
+- ["Directiva de la UE", "Cada país la adapta a su ley"]
+- ["Probabilidad × impacto", "Nivel de riesgo"]
+- ["Riesgo inherente", "El que hay antes de aplicar controles"]
+- ["Riesgo residual", "El que queda después"]
+- ["Mapa de riesgos", "Vista de todos los riesgos valorados"]
+caza:
+  titulo: "Registro de riesgos con tres errores"
+  lineas:
+  - ["Escala de 1 a 5 · nivel = probabilidad × impacto"]
+  - ["R1 · Fuga de datos de clientes · P3 × I5 = 15 · Control: cifrado y permisos"]
+  - ["R2 · Multa por cookies · P4 × I2 = 6 · Control: revisar el banner", "4 × 2 son 8. Un cálculo mal hecho cambia el orden de prioridades."]
+  - ["R3 · Fallo del proveedor de pagos · P2 × I4 = 8 · Control: segundo proveedor"]
+  - ["R4 · Acceso de exempleados · P3 × I4 = 12 · Responsable: todos", "Si responden todos, no responde nadie. Tiene que haber un nombre o un cargo."]
+  - ["R5 · Correo de phishing · P5 × I3 = 15 · Control: formación y segundo factor"]
+  - ["Riesgo residual: cero en todos los casos", "Ningún control elimina todo el riesgo. Se valora lo que queda y se acepta o se trata."]
+  - ["Revisión: cada seis meses o tras un cambio importante"]

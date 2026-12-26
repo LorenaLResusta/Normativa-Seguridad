@@ -13,5 +13,6 @@ La protección de datos es la parte del cumplimiento que más toca el trabajo di
 |---|---|
 | [Teoría](/ud04-datos/ud04-teoria/) | Fuentes del Derecho, principios y bases de legitimación, derechos, transferencias internacionales, privacidad desde el diseño, análisis de riesgos y EIPD, medidas, DPD y sanciones (2 h) |
 | [Prácticas](/ud04-datos/ud04-practicas/) | Registro de actividades, privacidad desde el diseño de una nueva función, Nextcloud con privacidad por defecto, análisis de riesgos y EIPD, el DPD de MiTienda (6 h) |
+| [Juego](/ud04-datos/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 8 horas (2 h de teoría y 6 h de prácticas).

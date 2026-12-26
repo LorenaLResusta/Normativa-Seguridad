@@ -82,6 +82,9 @@ Las asociaciones profesionales tienen **códigos deontológicos**, como el [Cód
 En 2016 se supo que empleados del banco estadounidense **Wells Fargo** habían abierto **millones de cuentas y tarjetas a nombre de clientes sin su permiso**. El banco había fijado objetivos de venta casi imposibles y presionaba a la plantilla para alcanzarlos. Despidió a miles de empleados, pero las autoridades concluyeron que el problema era la **cultura** impuesta desde arriba: en 2020 el banco aceptó pagar **3 000 millones de dólares** para cerrar las investigaciones. Moraleja: los incentivos que pone la dirección pesan más que cualquier código ético colgado en la intranet.
 {{< /caso >}}
 
+> [!TIP]
+> **La prueba de la portada.** ¿Te daría vergüenza verlo mañana en el periódico? Entonces puede ser legal, pero seguramente no es ético.
+
 ## 3. Políticas, procedimientos y estructura
 
 La documentación del cumplimiento se organiza como una **pirámide**: arriba pocos documentos, muy estables y aprobados por la dirección; abajo muchos, detallados y que cambian a menudo.
@@ -143,7 +146,8 @@ La intensidad depende del **riesgo** del proveedor: no es lo mismo la empresa qu
 En 2013 los atacantes que robaron los datos de unos **40 millones de tarjetas** de los clientes de la cadena estadounidense **Target** entraron con las credenciales de una pequeña empresa de **climatización** que tenía acceso a la red para gestionar facturas. Desde entonces, el acceso de terceros es uno de los primeros puntos que revisa cualquier auditoría de cumplimiento.
 {{< /sabias >}}
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-cumplimiento/ud01-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

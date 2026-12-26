@@ -79,6 +79,9 @@ Todo tratamiento necesita **una** de estas bases: **consentimiento** (libre, esp
 | MiTienda usa un servicio en la nube con servidores en EE. UU. | **Transferencia internacional**: solo es lícita con una **decisión de adecuación** (para EE. UU., el **Marco de Privacidad de Datos UE-EE. UU.** de 2023, si la empresa está adherida), **cláusulas contractuales tipo** de la Comisión o **normas corporativas vinculantes** |
 | Clientes de Francia e Italia | El RGPD es el mismo; la **ventanilla única** hace que MiTienda trate con la AEPD como autoridad principal |
 
+> [!TIP]
+> **Para cada dato, pregunta «¿para qué?».** Si nadie sabe contestar en una frase, no lo pidas. Lo que no guardas no se puede filtrar.
+
 ## 3. Privacidad desde el diseño y por defecto
 
 El **artículo 25 del RGPD** obliga a pensar en la protección de datos **antes** de construir un sistema y a configurarlo para que, **por defecto**, trate solo los datos necesarios.
@@ -162,7 +165,8 @@ En mayo de 2023 la autoridad irlandesa de protección de datos impuso a **Meta**
 En enero de 2021 la **AEPD** multó a **CaixaBank** con **6 millones de euros**, entonces la mayor sanción impuesta en España, por **no informar con claridad** a sus clientes de cómo trataba sus datos y por obtener consentimientos para hacer perfiles comerciales que **no eran válidos**. La lección para un informático: el texto de privacidad y las casillas del formulario no son «cosas de abogados»; si el sistema no las implementa bien, la base legal del tratamiento falla.
 {{< /caso >}}
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-datos/ud04-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

@@ -121,6 +121,9 @@ Aunque MiTienda tiene 42 personas y no está obligada, el canal es **uno de los 
 > [!WARNING]
 > El canal trata **datos personales** muy sensibles (de quien informa, de la persona investigada, de testigos). La propia Ley 2/2023 y la LOPDGDD limitan quién puede acceder a ellos y cuánto tiempo se conservan. Un canal implantado con una dirección de correo que lee toda la dirección no cumple.
 
+> [!TIP]
+> **Haz la prueba tú.** Envía una comunicación ficticia al canal y cronometra. ¿Quién la recibe? ¿Llega el acuse en siete días?
+
 ## 5. Antisoborno e ISO 37001
 
 El **soborno** es ofrecer, dar, pedir o aceptar una ventaja indebida para que alguien actúe incumpliendo sus obligaciones. Puede ser **público** (cohecho, a un funcionario) o **privado** (corrupción en los negocios, a un empleado de otra empresa). Las grandes leyes extranjeras (la estadounidense **FCPA** de 1977 y la británica **UK Bribery Act** de 2010) afectan también a empresas españolas que operan en esos países.
@@ -142,7 +145,8 @@ La norma **ISO 37001** (sistemas de gestión antisoborno; segunda edición, **20
 En **2008** el gigante alemán **Siemens** cerró las investigaciones de Estados Unidos y Alemania sobre una red de sobornos a funcionarios de decenas de países para conseguir contratos, pagando en total unos **1 600 millones de dólares** en multas. Las investigaciones descubrieron cuentas opacas y «cajas» de dinero para pagos irregulares. Siemens cambió a casi toda su alta dirección y construyó un programa de cumplimiento que hoy se estudia como modelo de **cómo reconstruir una cultura ética** después de un escándalo.
 {{< /caso >}}
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-penal/ud03-juego/): quiz, parejas y caza de errores.
 
 ## Para saber más
 

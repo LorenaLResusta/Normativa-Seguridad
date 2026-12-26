@@ -136,7 +136,11 @@ El conjunto se recoge en una **declaración de aplicabilidad** y se **verifica**
 El **11 de septiembre de 2026** empezó a aplicarse la primera obligación del **Reglamento de Ciberresiliencia**: los fabricantes de productos con elementos digitales que se vendan en la UE (desde un router hasta una aplicación) deben notificar las **vulnerabilidades explotadas activamente** y los **incidentes graves** que afecten a la seguridad de sus productos. Para ello ENISA puso en marcha ese mismo día la **plataforma única de notificación** (SRP). El primer aviso se envía en **24 horas**. Es una obligación nueva que afecta a cualquier empresa que desarrolle software, también a las pequeñas.
 {{< /sabias >}}
 
----
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-ciberseguridad/ud05-juego/): quiz, parejas y caza de errores.
+
+> [!WARNING]
+> **Error típico:** guardar la norma y olvidar la prueba. En una auditoría cuenta lo que puedes enseñar: un informe, un registro o un acta con fecha.
 
 ## Para saber más
 
