@@ -51,6 +51,8 @@ Cuando se redactó la Constitución, en España había muy pocos ordenadores y c
 | **Responsable** | Decide los fines y medios del tratamiento | MiTienda respecto de sus clientes |
 | **Encargado** | Trata los datos por cuenta del responsable | La agencia de marketing, el proveedor de alojamiento; MiTienda respecto de los datos del Ayuntamiento |
 
+{{< ilustra id="ud04-responsable-encargado" alt="Ana, la persona interesada, da sus datos a MiTienda, que es la responsable porque decide para qué se usan. MiTienda contrata a una empresa de mensajería, que es la encargada: trata los datos solo para lo que le mandan." pie="Quien decide para qué se usan los datos es el responsable; quien los trata por encargo, el encargado." >}}
+
 ### 2.2 Los principios (art. 5)
 
 | Principio | Qué exige | Pregunta para el informático |
@@ -66,6 +68,8 @@ Cuando se redactó la Constitución, en España había muy pocos ordenadores y c
 ### 2.3 Bases de legitimación (art. 6)
 
 Todo tratamiento necesita **una** de estas bases: **consentimiento** (libre, específico, informado e inequívoco; en España, desde los **14 años**), **ejecución de un contrato**, **obligación legal**, **intereses vitales**, **interés público** o **interés legítimo** (ponderándolo con los derechos de la persona). Ejemplo: los datos de envío de un pedido se tratan por **contrato**; las facturas, por **obligación legal**; el boletín comercial, por **consentimiento** (o por interés legítimo si es un cliente y se ofrecen productos similares, como permite el art. 21.2 de la LSSI).
+
+{{< ilustra id="ud04-bases" alt="Tres ejemplos de base legal. Enviar el pedido: contrato. Guardar la factura: obligación legal. Mandar publicidad: consentimiento." pie="El consentimiento no es la única base: cada uso necesita la suya." >}}
 
 ### 2.4 Los derechos
 
@@ -85,6 +89,8 @@ Todo tratamiento necesita **una** de estas bases: **consentimiento** (libre, esp
 ## 3. Privacidad desde el diseño y por defecto
 
 El **artículo 25 del RGPD** obliga a pensar en la protección de datos **antes** de construir un sistema y a configurarlo para que, **por defecto**, trate solo los datos necesarios.
+
+{{< ilustra id="ud04-defecto" alt="Dos formularios de registro. En el primero las casillas de publicidad y de compartir datos vienen marcadas. En el segundo, privacidad por defecto, vienen sin marcar y solo se pide el dato necesario." pie="Por defecto, lo más privado: la persona marca si quiere." >}}
 
 | Privacidad desde el diseño | Privacidad por defecto |
 |---|---|

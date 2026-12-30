@@ -30,6 +30,8 @@ Plantillas y ficheros de la unidad:
 
 {{< practica num="4.1" tipo="Guiada" duracion="1,5 h" nivel="2" ra="RA4: a, b" entorno="RGPD · LOPDGDD · Facilita RGPD o Gestiona RGPD (AEPD)" entrega="04-datos/rat.md" >}}
 
+{{< ilustra id="ud04-p-registro" alt="Las preguntas de cada fila del registro de actividades: qué datos, de quién, para qué, con qué base legal, a quién se dan y cuánto tiempo se guardan." pie="Seis preguntas por cada tratamiento." >}}
+
 #### Objetivo
 
 Elaborar el registro de actividades de tratamiento (RAT) de MiTienda, identificando la base legal de cada tratamiento y las transferencias internacionales.

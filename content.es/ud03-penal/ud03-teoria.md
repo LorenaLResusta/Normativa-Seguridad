@@ -55,6 +55,8 @@ El modelo debe cumplir **seis requisitos** (art. 31 bis.5):
 
 Si el modelo solo se puede acreditar parcialmente, cuenta como **atenuante**. También atenúa (art. 31 quater) confesar el delito antes de saber que hay un procedimiento judicial, colaborar en la investigación, reparar el daño o implantar un modelo eficaz **después** del delito y antes del juicio.
 
+{{< ilustra id="ud03-exencion" alt="Cuatro condiciones para que la empresa quede exenta: modelo adoptado antes del delito, supervisado por un órgano autónomo, eludido con engaño por quien delinque y sin dejar de vigilar. Tienen que cumplirse las cuatro." pie="Las cuatro a la vez: si falta una, no hay exención completa." >}}
+
 ### 1.2 Las penas
 
 El [artículo 33.7](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a33) prevé para las personas jurídicas: **multa** (por cuotas o proporcional), **disolución**, **suspensión** de actividades hasta cinco años, **clausura** de locales, **prohibición** de realizar las actividades en las que se cometió el delito, **inhabilitación** para obtener subvenciones y **contratar con el sector público**, e **intervención judicial**. Para MiTienda, perder la posibilidad de contratar con el Ayuntamiento sería casi tan grave como una multa.
@@ -120,6 +122,8 @@ Aunque MiTienda tiene 42 personas y no está obligada, el canal es **uno de los 
 
 > [!WARNING]
 > El canal trata **datos personales** muy sensibles (de quien informa, de la persona investigada, de testigos). La propia Ley 2/2023 y la LOPDGDD limitan quién puede acceder a ellos y cuánto tiempo se conservan. Un canal implantado con una dirección de correo que lee toda la dirección no cumple.
+
+{{< ilustra id="ud03-canal" alt="Línea de tiempo de una comunicación por el canal interno: se recibe, en 7 días naturales se confirma la recepción y en 3 meses, como regla general, se da respuesta." pie="Dos plazos: 7 días para acusar recibo y 3 meses para responder." >}}
 
 > [!TIP]
 > **Haz la prueba tú.** Envía una comunicación ficticia al canal y cronometra. ¿Quién la recibe? ¿Llega el acuse en siete días?

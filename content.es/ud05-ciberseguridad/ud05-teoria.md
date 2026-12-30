@@ -56,6 +56,8 @@ El **ENS** (Real Decreto 311/2022) fija la política de seguridad que deben apli
 | **Incidentes** | Notificación al **CCN-CERT** (plataforma LUCIA) |
 | **Estado de la seguridad** | Las administraciones informan cada año con la herramienta **INES** |
 
+{{< ilustra id="ud05-ens" alt="Cinco dimensiones valoradas en un sistema de ejemplo: confidencialidad media, integridad media, trazabilidad baja, autenticidad media y disponibilidad alta. La categoría del sistema es la de la más alta: ALTA." pie="La más alta manda: con una sola dimensión en alto, el sistema es de categoría ALTA." >}}
+
 {{< caso titulo="El ransomware que dejó sin servicio al SEPE" fuente="Wikipedia · Servicio Público de Empleo Estatal" url="https://es.wikipedia.org/wiki/Servicio_P%C3%BAblico_de_Empleo_Estatal" >}}
 En **marzo de 2021**, un ataque de **ransomware** (atribuido a Ryuk) paralizó los sistemas del **Servicio Público de Empleo Estatal**. Durante varios días, cientos de oficinas trabajaron sin sus aplicaciones y se retrasaron miles de citas y trámites de prestaciones en plena crisis de la pandemia. El caso aceleró la revisión del ENS, que se publicó renovado en 2022 con más peso en la **monitorización continua**, la **gestión de vulnerabilidades** y la **ciberresiliencia**, y con nuevas obligaciones para los proveedores del sector público.
 {{< /caso >}}
@@ -122,6 +124,8 @@ Las **bases de datos jurídicas** gratuitas más útiles son el buscador de **le
 ## 7. De la norma al control
 
 Cuando una norma nueva aplica, hay que convertir sus obligaciones en **controles**: medidas concretas, con responsable, evidencia y frecuencia de revisión.
+
+{{< ilustra id="ud05-norma-control" alt="De la norma al control en cuatro pasos: el RGPD pide seguridad adecuada, se traduce en la política de accesos, después en un control concreto, doble factor, y por último en una prueba, el registro de la configuración." pie="Una obligación sin prueba no se puede demostrar." >}}
 
 | Obligación (fuente) | Control | Tipo | Evidencia | Responsable |
 |---|---|---|---|---|

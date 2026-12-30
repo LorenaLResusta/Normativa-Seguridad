@@ -23,6 +23,8 @@ Diseñar un sistema de cumplimiento es responder, por escrito y con método, a t
 
 ## 1. Las normas que afectan a cada organización
 
+{{< ilustra id="ud02-jerarquia" alt="Orden de las normas. Arriba la Constitución y el Derecho de la Unión Europea, después las leyes, los reglamentos y, abajo, lo que se compromete la propia empresa: contratos y normas voluntarias como las ISO." pie="Una norma de abajo no puede contradecir a una de arriba." >}}
+
 ### 1.1 Las fuentes
 
 | Fuente | Qué es | Ejemplo |
@@ -77,6 +79,8 @@ La clave para aplicarla a distintos tipos de organizaciones es la **proporcional
 | **Gran empresa o cotizada** | Comité y función de cumplimiento independientes, auditoría interna, posible certificación ISO 37301 y UNE 19601, informe al consejo |
 | **Sector público** | Además del cumplimiento general, ENS obligatorio, transparencia, plan de medidas antifraude si gestiona fondos europeos |
 
+{{< ilustra id="ud02-pdca" alt="El ciclo de mejora continua: planificar, hacer, comprobar y mejorar, y vuelta a empezar." pie="No se acaba nunca: lo que se aprende al comprobar cambia el plan siguiente." >}}
+
 {{< sabias titulo="La familia ISO 37000" fuente="ISO · ISO 37301:2021" url="https://www.iso.org/standard/75080.html" >}}
 Las normas internacionales sobre gobierno y cumplimiento forman la familia **ISO 37000**: la **37000** trata del gobierno de las organizaciones, la **37001** de los sistemas antisoborno (UD03), la **37002** de los sistemas de denuncia de irregularidades y la **37301** del cumplimiento en general. En España, UNE añade normas propias para riesgos concretos: la **UNE 19601** (cumplimiento penal, revisada en 2025) y la **UNE 19602** (cumplimiento tributario).
 {{< /sabias >}}
@@ -122,6 +126,8 @@ Distintos tipos de organizaciones tienen **riesgos de cumplimiento** distintos. 
 
 > [!WARNING]
 > **Error típico:** poner todos los riesgos en «medio». Si todo es igual de importante, no has priorizado nada. Obliga a que alguno sea el primero.
+
+{{< ilustra id="riesgo" alt="Matriz de riesgo. En horizontal, el impacto; en vertical, la probabilidad. Abajo a la izquierda el riesgo es bajo, en verde; arriba a la derecha es alto, en rojo." pie="Cuanto más arriba y a la derecha, antes hay que actuar." >}}
 
 ## 4. Documentar el sistema
 

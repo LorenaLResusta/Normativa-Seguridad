@@ -89,6 +89,8 @@ En 2016 se supo que empleados del banco estadounidense **Wells Fargo** habían a
 
 La documentación del cumplimiento se organiza como una **pirámide**: arriba pocos documentos, muy estables y aprobados por la dirección; abajo muchos, detallados y que cambian a menudo.
 
+{{< ilustra id="ud01-piramide" alt="Pirámide de documentos. Arriba el código ético, después las políticas, los procedimientos y, en la base, los registros. Arriba hay pocos y cambian poco; abajo hay muchos y cambian a menudo." pie="Arriba, pocos y estables; abajo, muchos y cambiantes." >}}
+
 | Nivel | Documento | Ejemplo en MiTienda | Aprueba |
 |---|---|---|---|
 | 1 | **Código ético** | Valores y conductas esperadas de todas las personas | Órgano de administración |
